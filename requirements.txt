@@ -1,0 +1,9 @@
+torch
+torchvision
+gradio
+pandas
+matplotlib
+seaborn
+Pillow
+requests
+jupyter
